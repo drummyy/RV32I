@@ -16,7 +16,7 @@ always@(*) begin
         2'b01 : out = b;
         2'b10 : out = c;
         2'b11 : out = d;
-        default : out = {WIDTH{2'bxx}};
+        default : out = {WIDTH{1'bx}};
     endcase
 
 end

@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_pc_plus_4_addr_behav/xsimk -simmode gui -wdb tb_pc_plus_4_addr_behav.wdb -simrunnum 0 -socket 38763
+Design successfully loaded
+Design Loading Memory Usage: 197072 KB (Peak: 197128 KB)
+Design Loading CPU Usage: 1430 ms
+Simulation completed
+Simulation Memory Usage: 291620 KB (Peak: 336340 KB)
+Simulation CPU Usage: 1440 ms

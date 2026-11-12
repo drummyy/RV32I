@@ -1,0 +1,7 @@
+Running: xsim.dir/mux4_tb_behav/xsimk -simmode gui -wdb mux4_tb_behav.wdb -simrunnum 0 -socket 57835
+Design successfully loaded
+Design Loading Memory Usage: 197076 KB (Peak: 197132 KB)
+Design Loading CPU Usage: 1450 ms
+Simulation completed
+Simulation Memory Usage: 287524 KB (Peak: 336344 KB)
+Simulation CPU Usage: 1450 ms
