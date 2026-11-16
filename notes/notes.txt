@@ -1,0 +1,26 @@
+SINGLE CYCLE RV32I->
+
+After initial design with 100MHz clk: 
+  WNS: -1.328ns
+  TNS: -219.900ns
+  Number of failing endpoints: 224/1828
+  WHS: 0.264ns
+  THS: 0.0000ns
+  Number of failing endpoints : 0/1828
+  WPWS: 3.750ns
+  TPWS: 0.000ns
+  Number of failing endpoints: 0/253
+
+
+*had duplicate clocks from xdc, had to delete one
+
+After PLL 25Mhz clk:
+  WNS: 22.392ns
+  TNS: 0.000ns
+  Number of failing endpoints: 0/1828
+  WHS: 0.374ns
+  THS: 0.000ns
+  Number of failing endpoints: 0/1828
+  WPWS: 3.000ns
+  TPWS: 0.000ns
+  Number of failing endpoints: 0/258
